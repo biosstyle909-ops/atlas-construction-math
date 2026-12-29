@@ -1,0 +1,30 @@
+{
+  "name": "atlascalchub-formulas",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript formulas for roofing, concrete slabs, ASTM C90 CMU masonry, and swimming pool calculations.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Abu Quatada <https://atlascalchub.com/authors/abu-quatada/> (CloudNinjaDev)",
+  "homepage": "https://atlascalchub.com/",
+  "exports": {
+    ".": "./src/index.ts",
+    "./roofMath": "./src/roofMath.ts",
+    "./concreteSlabMath": "./src/concreteSlabMath.ts",
+    "./cmuMasonryMath": "./src/cmuMasonryMath.ts",
+    "./poolMath": "./src/poolMath.ts"
+  },
+  "scripts": {
+    "test": "node --test test/formulas.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "keywords": [
+    "construction-math",
+    "roof-pitch",
+    "concrete-slab",
+    "cmu-masonry",
+    "pool-chemistry",
+    "atlascalchub"
+  ]
+}
